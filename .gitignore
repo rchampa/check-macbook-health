@@ -1,0 +1,3 @@
+valores.env
+*.env
+!valores.env.example
